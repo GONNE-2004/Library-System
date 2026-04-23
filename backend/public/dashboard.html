@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="row" style="justify-content: space-between; align-items: center;">
+      <h1>Online Library</h1>
+      <button id="logoutBtn" class="secondary">Logout</button>
+    </div>
+
+    <div id="welcome" class="note"></div>
+    <div id="message"></div>
+
+    <section id="adminPanel" style="display: none;">
+      <h2>Add Book</h2>
+      <form id="bookForm">
+        <input id="title" placeholder="Title" required />
+        <input id="author" placeholder="Author" required />
+        <input id="quantity" type="number" min="0" placeholder="Quantity" required />
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Books</h2>
+      <div id="books" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>My Books</h2>
+      <div id="myBooks" class="grid"></div>
+    </section>
+  </div>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

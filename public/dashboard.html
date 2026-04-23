@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <h1>Online Library Dashboard</h1>
+      <button id="logoutBtn" class="secondary">Logout</button>
+    </div>
+
+    <div id="welcome" class="note"></div>
+    <div id="message"></div>
+
+    <section id="adminPanel" style="display:none;">
+      <h2>Admin: Add Book</h2>
+      <form id="bookForm">
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="text" id="author" placeholder="Author" required />
+        <input type="number" id="quantity" placeholder="Quantity" min="0" required />
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <h2>All Books</h2>
+    <div id="bookList" class="grid"></div>
+
+    <h2>My Borrowed Books</h2>
+    <div id="myBooks" class="grid"></div>
+  </div>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
